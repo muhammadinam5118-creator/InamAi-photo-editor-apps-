@@ -1,0 +1,6 @@
+{
+  "name": "Inam AI",
+  "description": "Smart, low-cost AI & offline photo editor with background removal, AI enhancement, object removal, filters, basic adjustments, and project gallery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
